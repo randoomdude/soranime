@@ -1,10 +1,10 @@
 <p align="center">
-<a href="https://seanime.app/">
+
 <img src="docs/images/seanime-logo.png" alt="preview" width="70px"/>
 </a>
 </p>
 
-<h1 align="center"><b>Seanime</b></h1>
+<h1 align="center"><b>Soranime</b></h1>
 
 <p align="center">
 <img src="https://s3.seanime.app/sea/img-20260508-090529-ioc20pjr--sq2.webp" alt="preview" width="100%"/>
